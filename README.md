@@ -3,7 +3,7 @@
 **Free Finite Element Simulation Software for Induction Heating & Hardening.**
 
 [![Website](https://img.shields.io/badge/Website-inductionsolver.com-0f172a?style=flat-square)](https://inductionsolver.com)
-[![Latest Release](https://img.shields.io/github/v/release/jrodrila/InductionSolver-Desktop?style=flat-square&color=2563eb)](https://github.com/TU-USUARIO/InductionSolver-Desktop/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/inductionsolver-dev/InductionSolver-Desktop?style=flat-square&color=2563eb)](https://github.com/TU-USUARIO/InductionSolver-Desktop/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-0284c7?style=flat-square)](#system-requirements)
 [![License](https://img.shields.io/badge/License-Freeware%20(Registration%20Required)-16a34a?style=flat-square)](./EULA.md)
 
@@ -26,7 +26,7 @@
 
 ## Download & Installation
 
-1. Go to the [**Releases**](https://github.com/jrodrila/InductionSolver-Desktop/releases/latest) page and download the latest Windows installer (`InductionSolver_x.x.x_x64-setup.exe`).
+1. Go to the [**Releases**](https://github.com/inductionsolver-dev/InductionSolver-Desktop/releases/latest) page and download the latest Windows installer (`InductionSolver_x.x.x_x64-setup.exe`).
 2. Run the installer and follow the setup wizard.
 3. Launch **InductionSolver** and enter your free license key (you can request one in 30 seconds at [inductionsolver.com/download](https://inductionsolver.com/download)).
 4. **Automatic Updates:** When a new version is released, the application will notify you on startup and only update if you choose to accept.
